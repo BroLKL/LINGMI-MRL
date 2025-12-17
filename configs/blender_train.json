@@ -1,0 +1,37 @@
+{
+    "backbone": "resnet",
+    "model_name": "edp2022",
+    "data_path": "data/blender",
+    "val_path": null,
+    "log_dir": "./edp2022",
+    "num_epochs": 60,
+    "log_frequency": 1,
+    "save_frequency": 1,
+    "png": true,
+    "learning_rate": 0.008,
+    "lr_decade_coeff": 0.81,
+    "betas": [0.9, 0.99],
+    "weight_decay": 0.01,
+
+    "num_layers": 50,
+    "height": 320,
+    "width": 320,
+    "frame_ids": [0],
+    "scales": [0],
+
+    "batch_size": 10,
+    "num_workers": 1,
+
+    "use_depth_loss": true,
+    "use_smooth_loss": true,
+    "use_normal_loss": true,
+    "use_edge_loss": true,
+
+    "weight_depth_loss": 1.25,
+    "weight_smooth_loss": 0.5,
+    "weight_normal_pc_loss": 0.25,
+    "weight_normal_norm_loss": 0.35,
+    "weight_edge_loss": 0.35,
+
+    "test": true
+}

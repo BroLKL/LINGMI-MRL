@@ -1,0 +1,22 @@
+## 核心依赖（训练/推理）
+# 说明：
+# - PyTorch/torchvision 建议按你的 CUDA 环境单独安装（见 README），这里不强制 pin 以避免安装到 CPU 轮子。
+# - 如需位姿/李群相关功能（EndoSLAM、geometry/lie.py），请再安装 requirements-extra.txt。
+
+numpy==1.23.5
+matplotlib==3.7.1
+Pillow==9.5.0
+PyYAML==6.0
+six==1.16.0
+tqdm==4.64.1
+
+opencv-python>=4.7.0
+imageio>=2.28.0
+
+kornia==0.6.10
+timm==0.6.12
+tensorboardX==2.6
+pytorch_lightning==1.9.4
+
+# 可选但常用（评估/点云输出）
+open3d==0.16.0

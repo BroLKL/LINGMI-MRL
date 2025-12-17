@@ -1,0 +1,14 @@
+name: lingmi-mr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+      - -r requirements.txt
+      # 如需可选功能再加：
+      # - -r requirements-extra.txt
+
+# 重要：建议按你的 CUDA 环境单独安装 PyTorch/torchvision
+# 参考 README 的安装说明（Windows 上通常用 pip + PyTorch 官方命令最稳）。
+

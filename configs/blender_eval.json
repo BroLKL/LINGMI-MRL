@@ -1,0 +1,8 @@
+{
+    "log_path": "lightning_logs\\version_0",
+    "image_path": "data/deepcolortest/img/T3320",
+    "intrinsic_path": "assets\\blender.yaml",
+    "ext": ".png",
+    "output_path": "./output",
+    "show": false
+}

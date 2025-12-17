@@ -1,0 +1,9 @@
+## 可选依赖（仅当你需要这些功能时安装）
+#
+# - pytorch3d：EndoSLAM/位姿/李群变换（Windows 下可能需要按 CUDA/torch 版本匹配安装）
+# - torchviz/torchsummary：仅用于调试可视化（已在代码中做成可选，不装也能跑训练）
+
+pytorch3d>=0.7.3
+torchviz>=0.0.2
+torchsummary>=1.5.1
+
